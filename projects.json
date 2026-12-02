@@ -12,11 +12,12 @@
       "Bioinformatics"
     ],
     "image": "assets/drug_repurposing.png",
-    "imageCredit": "Graphical abstract created with Google Gemini"
+    "imageCredit": "Graphical abstract created with Google Gemini",
+    "requestAccess": true
   },
   {
-  "title": "Knowledge Hub LLM System",
-  "description": "Developing a multi-stage AI pipeline for a global research knowledge hub. Implemented synthetic data generation and dummy report creation using the OpenAI API, along with a Retrieval-Augmented Generation (RAG) system with memory. Currently working toward fine-tuning LLMs on actual research papers and designing multi-agent monitoring with guardrails.",
+  "title": "Knowledge Hub LLM System with ChartMiner: Automated Data Extraction Workflow from PDFs",
+  "description": "Developing an AI pipeline for a research knowledge hub. The project includes ChartMiner, a workflow for extracting data from PDFs, and a retrieval-augmented generation (RAG) system with conversation memory.",
   "tags": [
     "LLM",
     "OpenAI API",
@@ -30,7 +31,7 @@
   "image": "assets/STEPS_icon.png"
 },
   {
-  "title": "VOC Sensing Dye Detection Models",
+  "title": "VOC Sensing Dye Detection Models with Hybrid LSTM-Transformer-VAE Pipeline for Molecular SMILES Representation",
   "description": "Developed three deep generative models (VAE, LTVAE, and Trans-VAE) for dye–VOC interaction prediction, trained and evaluated on identical datasets. Compared architectures and trainable parameters with near-similar performance outcomes.",
   "tags": [
     "PyTorch",
@@ -45,29 +46,29 @@
   "image": "assets/molecule.png"
 },
 {
-  "title": "Vision Transformer for Image Classification",
-  "description": "Implemented a Vision Transformer (ViT) from scratch in PyTorch for image classification on CIFAR-10. Focused on understanding patch embeddings, self-attention, and transformer blocks rather than maximizing accuracy, as part of a computer vision course project.",
+  "title": "Computer Vision with Vision Transformers and CNNs",
+  "description": "Built a Vision Transformer from scratch in PyTorch for CIFAR-10 image classification and a 2D CNN for Laplacian blob detection. The two course projects explored patch embeddings and self-attention and compared CNN-based blob detection with classical image processing.",
   "tags": [
     "Vision Transformer",
     "PyTorch",
     "Computer Vision",
     "Image Classification",
     "CIFAR-10",
-    "Attention Mechanisms"
+    "CNN",
+    "Blob Detection"
   ],
   "image": "assets/VT.webp"
 },
 {
-  "title": "Laplacian Blob Detector with 2D CNN",
-  "description": "Implemented a 2D CNN-based model for detecting Laplacian blobs as part of an image processing course project. Combined classical image processing principles with deep learning, comparing CNN detection with traditional methods.",
-  "tags": [
-    "CNN",
-    "Image Processing",
-    "Blob Detection",
-    "Laplacian of Gaussian",
-    "Deep Learning",
-    "2D Convolutions"
-  ],
-  "image": "assets/blob.webp"
+  "title": "Deploy-LTVAE: AWS Inference for Molecular SMILES",
+  "description": "Deploys the LTVAE model on AWS to generate latent vectors and 2D molecular structure representations from SMILES inputs.",
+  "tags": ["AWS", "LTVAE", "SMILES", "Model Deployment"],
+  "code": "https://github.com/mhreza-ruet/ltvae-deploy"
+},
+{
+  "title": "RAG-Based Discord Chatbot for Real-Time Q&A",
+  "description": "Integrates a retrieval-augmented chatbot into Discord to answer questions in real time using relevant information retrieved from its knowledge base.",
+  "tags": ["Discord", "RAG", "LLM", "Chatbot"],
+  "code": "https://github.com/mhreza-ruet/discord-bot"
 }
 ]

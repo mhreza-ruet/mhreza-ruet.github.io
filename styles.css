@@ -94,6 +94,15 @@ body{
 .card .desc{color:var(--muted)}
 .card .links{display:flex; gap:10px; margin-top:auto}
 .card .links a{color:var(--text); text-decoration:none; border:1px solid var(--border); padding:6px 10px; border-radius:10px}
+.card .links button{padding:6px 10px; border-radius:10px}
+.project-access-dialog{
+  width:min(32rem, calc(100% - 2rem)); padding:clamp(16px, 5vw, 28px);
+  background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:16px;
+}
+.project-access-dialog::backdrop{background:rgba(0,0,0,.65)}
+.project-access-dialog h2{margin:0}
+.project-access-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:18px}
+.card .links button, .project-access-actions button{font:inherit; background:transparent; cursor:pointer}
 
 .pubs{line-height:1.8; display:grid; gap:24px}
 .pub-year h3{margin:0 0 8px}

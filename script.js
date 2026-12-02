@@ -16,15 +16,16 @@
     .then(items => {
       const grid = document.getElementById('projectGrid');
       if(!grid) return;
+      const accessDialog = document.getElementById('projectAccessDialog');
       const frag = document.createDocumentFragment();
       items.forEach(p => {
         const card = document.createElement('article');
         card.className = 'card';
         card.innerHTML = `
-          <div class="card-media">
-            <img src="${p.image || 'assets/placeholder.svg'}" alt="${p.title} graphical abstract" loading="lazy">
+          ${p.image ? `<div class="card-media">
+            <img src="${p.image}" alt="${p.title} graphical abstract" loading="lazy">
             ${p.imageCredit ? `<span class="image-credit">${p.imageCredit}</span>` : ''}
-          </div>
+          </div>` : ''}
           <div class="title">${p.title}</div>
           <div class="desc">${p.description}</div>
           <div class="tags">${(p.tags||[]).map(t=>`<span class="tag">${t}</span>`).join(' ')}</div>
@@ -32,8 +33,12 @@
             ${p.demo ? `<a href="${p.demo}">Demo</a>` : ''}
             ${p.code ? `<a href="${p.code}">Code</a>` : ''}
             ${p.paper ? `<a href="${p.paper}">Paper</a>` : ''}
+            ${p.requestAccess && accessDialog ? '<button class="btn" type="button" aria-haspopup="dialog">Request access</button>' : ''}
           </div>
         `;
+        if(p.requestAccess && accessDialog){
+          card.querySelector('button').addEventListener('click', () => accessDialog.showModal());
+        }
         frag.appendChild(card);
       });
       grid.appendChild(frag);
