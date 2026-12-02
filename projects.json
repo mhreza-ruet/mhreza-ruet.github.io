@@ -26,7 +26,7 @@
     "Fine-tuning",
     "Multi-agent Systems"
   ],
-  "code": "https://github.com/mhreza-ruet/Proj-showcase/tree/main/STEPS-LLM",
+  "code": "https://github.com/mhreza-ruet/steps-knowledge-hub",
   "image": "assets/STEPS_icon.png"
 },
   {
@@ -41,7 +41,7 @@
     "GPU Training",
     "Remote VM"
   ],
-  "code": "https://github.com/mhreza-ruet/Proj-showcase/tree/main/Cheminformatics",
+  "code": "https://github.com/mhreza-ruet/ltvae",
   "image": "assets/molecule.png"
 },
 {
@@ -55,7 +55,6 @@
     "CIFAR-10",
     "Attention Mechanisms"
   ],
-  "code": "https://github.com/mhreza-ruet/Proj-showcase/tree/main/ECE-763",
   "image": "assets/VT.webp"
 },
 {
@@ -69,7 +68,6 @@
     "Deep Learning",
     "2D Convolutions"
   ],
-  "code": "https://github.com/mhreza-ruet/Proj-showcase/tree/main/ECE-558_Img_Processing",
   "image": "assets/blob.webp"
 }
 ]
